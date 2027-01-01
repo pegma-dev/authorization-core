@@ -49,10 +49,10 @@
     "@pegma/authorization-stripe": "0.4.0",
     "@pegma/authorization-tokens": "0.4.0",
     "@pegma/storage-core": "0.4.0",
-    "@types/node": "^26.6.11",
-    "fast-check": "^4.11.0",
-    "prettier": "^3.10.1",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "fast-check": "^5.0.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
